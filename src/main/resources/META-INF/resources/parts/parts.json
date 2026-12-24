@@ -1,0 +1,142 @@
+[
+ {
+  "name": "pcb1",
+  "title": "Distance sensor",
+  "good": [
+   "pcb1/learn-0033.jpg",
+   "pcb1/learn-0165.jpg",
+   "pcb1/learn-0297.jpg",
+   "pcb1/learn-0429.jpg",
+   "pcb1/learn-0561.jpg",
+   "pcb1/learn-0693.jpg",
+   "pcb1/learn-0825.jpg",
+   "pcb1/learn-0957.jpg"
+  ],
+  "line": [
+   "pcb1/good-0085.jpg",
+   "pcb1/bad-050.jpg",
+   "pcb1/good-0257.jpg",
+   "pcb1/bad-055.jpg",
+   "pcb1/bad-093.jpg",
+   "pcb1/good-0416.jpg",
+   "pcb1/bad-081.jpg",
+   "pcb1/good-0587.jpg",
+   "pcb1/bad-007.jpg",
+   "pcb1/good-0746.jpg",
+   "pcb1/good-0918.jpg",
+   "pcb1/bad-009.jpg"
+  ]
+ },
+ {
+  "name": "pcb4",
+  "title": "Charger board",
+  "good": [
+   "pcb4/learn-0033.jpg",
+   "pcb4/learn-0165.jpg",
+   "pcb4/learn-0297.jpg",
+   "pcb4/learn-0429.jpg",
+   "pcb4/learn-0562.jpg",
+   "pcb4/learn-0694.jpg",
+   "pcb4/learn-0826.jpg",
+   "pcb4/learn-0958.jpg"
+  ],
+  "line": [
+   "pcb4/good-0085.jpg",
+   "pcb4/bad-016.jpg",
+   "pcb4/good-0257.jpg",
+   "pcb4/bad-084.jpg",
+   "pcb4/bad-010.jpg",
+   "pcb4/good-0416.jpg",
+   "pcb4/bad-014.jpg",
+   "pcb4/good-0588.jpg",
+   "pcb4/bad-054.jpg",
+   "pcb4/good-0747.jpg",
+   "pcb4/good-0919.jpg",
+   "pcb4/bad-064.jpg"
+  ]
+ },
+ {
+  "name": "cashew",
+  "title": "Cashew",
+  "good": [
+   "cashew/learn-016.jpg",
+   "cashew/learn-082.jpg",
+   "cashew/learn-148.jpg",
+   "cashew/learn-213.jpg",
+   "cashew/learn-279.jpg",
+   "cashew/learn-345.jpg",
+   "cashew/learn-411.jpg",
+   "cashew/learn-476.jpg"
+  ],
+  "line": [
+   "cashew/good-042.jpg",
+   "cashew/bad-034.jpg",
+   "cashew/good-128.jpg",
+   "cashew/bad-036.jpg",
+   "cashew/bad-033.jpg",
+   "cashew/good-207.jpg",
+   "cashew/bad-018.jpg",
+   "cashew/good-292.jpg",
+   "cashew/bad-078.jpg",
+   "cashew/good-371.jpg",
+   "cashew/good-457.jpg",
+   "cashew/bad-088.jpg"
+  ]
+ },
+ {
+  "name": "capsules",
+  "title": "Capsules",
+  "good": [
+   "capsules/learn-019.jpg",
+   "capsules/learn-099.jpg",
+   "capsules/learn-178.jpg",
+   "capsules/learn-257.jpg",
+   "capsules/learn-336.jpg",
+   "capsules/learn-415.jpg",
+   "capsules/learn-495.jpg",
+   "capsules/learn-574.jpg"
+  ],
+  "line": [
+   "capsules/good-051.jpg",
+   "capsules/bad-063.jpg",
+   "capsules/good-154.jpg",
+   "capsules/bad-055.jpg",
+   "capsules/bad-024.jpg",
+   "capsules/good-249.jpg",
+   "capsules/bad-025.jpg",
+   "capsules/good-352.jpg",
+   "capsules/bad-014.jpg",
+   "capsules/good-447.jpg",
+   "capsules/good-550.jpg",
+   "capsules/bad-098.jpg"
+  ]
+ },
+ {
+  "name": "chewinggum",
+  "title": "Chewing gum",
+  "good": [
+   "chewinggum/learn-016.jpg",
+   "chewinggum/learn-082.jpg",
+   "chewinggum/learn-148.jpg",
+   "chewinggum/learn-215.jpg",
+   "chewinggum/learn-281.jpg",
+   "chewinggum/learn-347.jpg",
+   "chewinggum/learn-413.jpg",
+   "chewinggum/learn-479.jpg"
+  ],
+  "line": [
+   "chewinggum/good-043.jpg",
+   "chewinggum/bad-053.jpg",
+   "chewinggum/good-129.jpg",
+   "chewinggum/bad-049.jpg",
+   "chewinggum/bad-018.jpg",
+   "chewinggum/good-208.jpg",
+   "chewinggum/bad-060.jpg",
+   "chewinggum/good-294.jpg",
+   "chewinggum/bad-099.jpg",
+   "chewinggum/good-373.jpg",
+   "chewinggum/good-459.jpg",
+   "chewinggum/bad-088.jpg"
+  ]
+ }
+]
