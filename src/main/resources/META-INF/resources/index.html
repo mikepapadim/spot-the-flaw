@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spot the Flaw</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Spot the Flaw</h1>
+  <p>Show it a few good parts. It has never seen a bad one, and finds them anyway.</p>
+</header>
+<main id="main">
+  <section id="bench">
+    <canvas id="stage" aria-label="The part under inspection"></canvas>
+    <div id="stamp" role="status" aria-live="polite"></div>
+    <p id="hint">Loading the network</p>
+    <div id="twin" hidden><canvas width="112" height="112"></canvas><span>the closest thing in any good part</span></div>
+    <div class="code" id="panel" hidden>
+      <div class="tabs" role="tablist"><button role="tab" data-tab="eye" aria-selected="true">Looking</button><button role="tab" data-tab="memory" aria-selected="false">Comparing, on the GPU</button><button role="tab" data-tab="inspector" aria-selected="false">Judging</button></div>
+      <pre id="code" tabindex="0"></pre>
+    </div>
+  </section>
+  <aside>
+    <h2>What good looks like <span id="count"></span></h2>
+    <div id="tray"></div>
+    <h2>How strange is this one?</h2>
+    <div id="gauge"><i id="level"></i><b id="mark"></b></div>
+    <p id="words"></p>
+    <label>Strictness <input type="range" id="strict" min="0" max="100" value="50"></label>
+  </aside>
+</main>
+<div id="belt" aria-label="Parts that wait for inspection"></div>
+<nav>
+  <div class="tools" id="products"></div>
+  <div class="tools"><button data-look="0" aria-pressed="false">Photo</button><button data-look="1" aria-pressed="true">Find flaws</button><button data-look="2" aria-pressed="false">What it sees</button></div>
+  <div class="tools"><button id="camera" aria-pressed="false">Camera</button><button id="teach" hidden>This one is good</button><button id="forget" hidden>Forget all</button></div>
+  <div class="tools"><button id="run" aria-pressed="true">Stop the belt</button><button id="show" aria-pressed="false">Show the code</button></div>
+</nav>
+<div id="server" class="server"><b id="server-name">Quarkus</b><span id="server-facts">connecting</span><span id="speed"></span></div>
+<footer>Network: <a href="https://huggingface.co/facebook/dinov2-small">DINOv2 Small</a>, Apache License 2.0. Pictures: <a href="https://github.com/amazon-science/spot-diff">VisA</a>, © Amazon, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and made smaller. What your camera sees stays on this computer.</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

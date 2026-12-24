@@ -1,0 +1,42 @@
+:root {
+  --bg: #07090d; --panel: #11161e; --line: #273040; --text: #eef2f6; --dim: #97a5b6; --accent: #ffb454; --good: #4be3a0; --bad: #ff5a3c; --server: #5cc8ff;
+  --mono: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0 auto; max-width: 1560px; padding: 16px 26px; background: var(--bg); color: var(--text); font: 16px/1.45 system-ui, "Segoe UI", sans-serif; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; margin-bottom: 12px; }
+h1 { margin: 0; font-size: 30px; letter-spacing: -.01em; } header p { margin: 0; color: var(--dim); }
+h2 { margin: 0 0 8px; font-size: 15px; font-weight: 600; color: var(--dim); } h2 span { float: right; font-weight: 400; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) 316px; gap: 18px; }
+#bench { position: relative; } #stage { display: block; width: 100%; aspect-ratio: 11 / 8; max-height: 66vh; border-radius: 12px; background: #000; cursor: crosshair; }
+#hint { position: absolute; inset: auto 0 18px; margin: 0; text-align: center; font-size: 18px; text-shadow: 0 1px 6px #000, 0 0 2px #000; pointer-events: none; }
+#stamp { position: absolute; top: 26px; right: 26px; padding: 4px 22px; border: 5px solid; border-radius: 10px; font: 800 44px/1.15 system-ui, sans-serif; letter-spacing: .04em; opacity: 0; transform: rotate(-9deg) scale(1.7); pointer-events: none; background: #0009; }
+#stamp.good { color: var(--good); } #stamp.bad { color: var(--bad); }
+#stamp.on { opacity: 1; transform: rotate(-9deg) scale(1); transition: transform .16s cubic-bezier(.2, 1.6, .5, 1), opacity .08s; }
+#twin { position: absolute; left: 18px; bottom: 18px; display: flex; align-items: end; gap: 10px; pointer-events: none; } #twin canvas { border: 2px solid var(--good); border-radius: 8px; } #twin span { max-width: 130px; font-size: 14px; text-shadow: 0 1px 4px #000, 0 0 2px #000; }
+aside { display: flex; flex-direction: column; }
+#tray { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; min-height: 172px; align-content: start; margin-bottom: 20px; } #tray canvas { width: 100%; border-radius: 6px; outline: 1px solid var(--line); animation: drop .3s; } #tray canvas.twin { outline: 3px solid var(--good); }
+@keyframes drop { from { transform: translateY(-14px); opacity: 0; } }
+#gauge { position: relative; height: 26px; border-radius: 13px; background: linear-gradient(90deg, #12372b, #2c3a1c 45%, #4a2d14 60%, #5c1a10); overflow: hidden; } #level { position: absolute; inset: 0 auto 0 0; width: 0; background: linear-gradient(90deg, var(--good), #d8e05a 47%, var(--accent) 60%, var(--bad)); background-size: 316px; transition: width .35s cubic-bezier(.2, .9, .3, 1); }
+#mark { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: #fff; }
+#words { min-height: 48px; margin: 10px 0 14px; } #words strong { font-size: 20px; } #words small { display: block; font-size: 14px; color: var(--dim); }
+label { display: flex; align-items: center; gap: 10px; color: var(--dim); } input[type=range] { flex: 1; accent-color: var(--accent); }
+#belt { position: relative; height: 118px; margin: 16px 0 4px; overflow: hidden; border-radius: 10px; background: repeating-linear-gradient(90deg, #171d27 0 38px, #0e131a 38px 42px); background-position-x: var(--roll, 0px); border-block: 5px solid #262f3d; }
+#belt button { position: absolute; top: 9px; left: 0; width: 124px; height: 90px; padding: 0; border: 3px solid #475365; border-radius: 9px; overflow: hidden; background: #000; will-change: transform; } #belt img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#belt .good { border-color: var(--good); } #belt .bad { border-color: var(--bad); box-shadow: 0 0 22px #ff5a3c90; } #belt .now { border-color: #fff; }
+#belt::after { content: ""; position: absolute; top: 0; bottom: 0; left: calc(50% - 1px); width: 2px; background: var(--accent); box-shadow: 0 0 14px 3px var(--accent); }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin: 12px 0; } .tools { display: flex; flex-wrap: wrap; gap: 6px; }
+button { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 7px 13px; cursor: pointer; }
+button:hover { border-color: var(--dim); } button[aria-pressed=true], button[aria-selected=true] { background: #33260f; border-color: var(--accent); } #teach { background: var(--good); border-color: var(--good); color: #04130c; font-weight: 700; }
+:is(button, pre, input):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.server { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; padding: 9px 16px; background: var(--panel); border-radius: 8px; color: var(--dim); font-variant-numeric: tabular-nums; }
+.server b { color: var(--server); } .server b::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 10px; border-radius: 50%; background: var(--server); } .server.down { --server: var(--bad); }
+#speed { margin-left: auto; color: var(--text); font-weight: 600; }
+footer { margin-top: 12px; font-size: 14px; color: var(--dim); } a { color: var(--server); }
+.code { position: absolute; inset: 0 0 0 auto; width: min(840px, 100%); display: flex; flex-direction: column; background: rgb(8 11 16 / .96); border: 1px solid var(--line); border-radius: 12px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 12px; } .tabs button { font-size: 14px; padding: 4px 10px; }
+pre { flex: 1; margin: 0; padding: 4px 16px 16px; overflow: auto; font: 13px/1.5 var(--mono); }
+.k { color: #ff8b8b; } .c { color: #93a1af; } .n { color: #8fd0ff; } .a { color: #ffd580; }
+@media (max-width: 900px) { body { padding: 14px; } main { grid-template-columns: minmax(0, 1fr); } #stamp { font-size: 28px; top: 14px; right: 14px; } #tray { grid-template-columns: repeat(8, 1fr); min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { #tray canvas { animation: none; } #stamp.on, #level { transition: none; } }

@@ -1,0 +1,10 @@
+{
+  "catalogs": {},
+  "aliases": {
+    "flaw": {
+      "script-ref": "SpotTheFlaw.java",
+      "description": "Show it a few good parts and it finds the bad ones: a neural network and a search kernel in Java on the GPU. Quarkus, jitNN, TornadoVM"
+    }
+  },
+  "templates": {}
+}
