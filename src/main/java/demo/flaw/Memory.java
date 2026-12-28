@@ -16,7 +16,7 @@ final class Memory {
 
     static final int MOST = 24; // good parts
     private static final int TEAM = 128; // GPU threads that search together
-    private static final int SHARE = 16; // squares that they search for; Eye.SQUARES is a multiple of it
+    private static final int SHARE = 8; // squares that they search for, few enough for the fast memory of a Mac; Eye.SQUARES is a multiple of it
 
     private final float[] numbers = new float[MOST * Eye.SQUARES * Eye.NUMBERS];
     private float[] axes = new float[Eye.NUMBERS * 3];
@@ -25,11 +25,11 @@ final class Memory {
 
     // tag::memory[]
     /**
-     * A TornadoVM kernel in plain Java. 128 GPU threads take 16 squares of the picture, go through everything that is remembered and
+     * A TornadoVM kernel in plain Java. 128 GPU threads take 8 squares of the picture, go through everything that is remembered and
      * agree on the closest square for each. If even that one is far away, no good part ever looked like this.
      */
     static void nearest(KernelContext gpu, FloatArray seen, FloatArray bank, IntArray facts, FloatArray far, FloatArray like, int squares, int numbers) {
-        float[] mine = gpu.allocateFloatLocalArray(SHARE * Eye.NUMBERS); // the 16 squares, in fast memory
+        float[] mine = gpu.allocateFloatLocalArray(SHARE * Eye.NUMBERS); // the 8 squares, in fast memory
         float[] best = gpu.allocateFloatLocalArray(SHARE * TEAM);
         int[] where = gpu.allocateIntLocalArray(SHARE * TEAM);
         int first = gpu.groupIdx * SHARE;
